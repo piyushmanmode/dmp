@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piyush · Digital Marketing Portfolio</title>
+<meta name="description" content="Piyush, digital marketing fresher. SEO, social media, paid ads, content, email and analytics projects with measurable results.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12142b; --muted:#474a66; --bg:#f5f6fa; --card:#fff; --line:#dfe2ee;
+  --accent:#2f45e0; --lime:#d6f36b; --lav:#dfe2f5; --mint:#e9f7c4; --rose:#f5dfe9; --sky:#dcf0fa;
+  --display:'Space Grotesk',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;font-family:Inter,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:#2438c9;text-decoration:none}
+a:hover{color:var(--ink)}
+img,svg{display:block;max-width:100%}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:75rem;margin:0 auto;padding:0 1.5rem}
+.section{padding:5rem 0}
+.section h2{font-size:clamp(2rem,4vw,2.5rem);margin-bottom:.5rem}
+.lead{color:var(--muted);font-size:1.1rem;max-width:40rem;margin-bottom:2.25rem}
+.eyebrow{font-weight:600;color:var(--accent);font-size:.95rem;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.6rem;border-radius:99px;font-weight:600;border:2px solid transparent;transition:transform .15s,background .15s,color .15s;cursor:pointer;font:inherit;font-weight:600}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{color:#fff;background:#2236c4}
+.btn-outline{border-color:var(--ink);color:var(--ink);background:transparent}.btn-outline:hover{background:var(--ink);color:#fff}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{color:var(--lime)}
+.hl{background:var(--lime);padding:0 .3rem}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(245,246,250,.85);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-color:var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.5rem;max-width:75rem;margin:0 auto}
+.logo{font-family:var(--display);font-weight:700;font-size:1.35rem;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:1.75rem;font-weight:500}
+.nav-links a{color:var(--ink)}
+.nav-links a:not(.btn):hover{color:var(--accent)}
+.nav-links .btn{padding:.6rem 1.3rem;background:var(--ink);color:#fff}
+.menu-btn{display:none;background:none;border:0;padding:.4rem;cursor:pointer}
+.menu-btn span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.2s}
+@media (max-width:820px){
+  .menu-btn{display:block}
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.5rem 1.25rem;display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem 0;width:100%}
+  .nav-links .btn{width:auto;margin-top:.5rem}
+}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;gap:3rem;align-items:center;padding:3rem 1.5rem 5rem}
+.hero-text{flex:999 1 30rem;min-width:0;display:flex;flex-direction:column;gap:1.5rem}
+.hero h1{font-size:clamp(2.5rem,7vw,4.5rem);line-height:1.04;letter-spacing:-.02em}
+.hero-sub{font-size:1.15rem;max-width:36rem;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem}
+.badge{font-size:.85rem;font-weight:600;padding:.35rem .8rem;border-radius:99px;background:#fff;border:1px solid var(--line)}
+.badge .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#22c55e;margin-right:.4rem;box-shadow:0 0 0 3px #22c55e33}
+.hero-photo{flex:1 1 20rem;max-width:26rem;aspect-ratio:4/5;border-radius:12rem 12rem 1.5rem 1.5rem;background:var(--lav);position:relative;overflow:hidden}
+.hero-photo .chip{position:absolute;background:#fff;border-radius:1rem;padding:.7rem 1rem;box-shadow:0 10px 30px #12142b1f;font-size:.85rem;line-height:1.35}
+.hero-photo .chip b{font-family:var(--display);font-size:1.2rem;display:block}
+.chip.c1{left:1rem;bottom:5.5rem}.chip.c2{right:1rem;bottom:1.25rem}
+
+/* stats */
+.stats{background:var(--ink);color:#fff}
+.stats .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:2rem;padding:2.5rem 1.5rem}
+.stat-num{font-family:var(--display);font-size:2.4rem;font-weight:700;color:var(--lime);line-height:1.2}
+.stat-label{color:#c9cbe0}
+.stats-note{font-size:.8rem;color:#8d90ad;padding:0 1.5rem 1.5rem}
+
+/* about */
+.about{display:flex;flex-wrap:wrap;gap:2rem 4rem}
+.about h2{flex:1 1 16rem}
+.about-body{flex:2 1 26rem;font-size:1.1rem;display:flex;flex-direction:column;gap:1rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1rem;margin-top:.75rem}
+.fact{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1rem 1.1rem;font-size:.95rem}
+.fact small{display:block;color:var(--muted);font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.25rem;padding:1.75rem;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 40px #12142b14}
+.card h3{font-size:1.35rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.6rem}
+.card p{color:var(--muted);margin-bottom:1rem}
+.icon{width:2.4rem;height:2.4rem;border-radius:.75rem;display:grid;place-items:center;font-size:1.15rem;flex:none}
+.tools{font-size:.88rem;font-weight:600;color:var(--accent)}
+.bar{height:6px;border-radius:99px;background:#eef0f7;margin-top:1rem;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;width:0;transition:width 1.2s ease}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
+.filter{border:1px solid var(--line);background:#fff;padding:.5rem 1.1rem;border-radius:99px;font:inherit;font-weight:600;font-size:.9rem;cursor:pointer;color:var(--ink)}
+.filter.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.work-card{cursor:pointer;display:flex;flex-direction:column;background:none;border:0;padding:0;text-align:left;font:inherit;color:inherit}
+.work-card .thumb{width:100%;aspect-ratio:4/3;border-radius:1.25rem;overflow:hidden;position:relative;transition:transform .25s}
+.work-card:hover .thumb{transform:scale(1.015)}
+.work-card .tag{position:absolute;top:1rem;left:1rem;background:#fff;font-size:.78rem;font-weight:700;padding:.3rem .7rem;border-radius:99px}
+.work-card h3{font-size:1.3rem;margin:1rem 0 .25rem}
+.work-card .meta{color:var(--muted);font-size:.95rem}
+.work-card .result{margin-top:.5rem;font-weight:700;color:var(--accent);font-size:.95rem}
+.work-card.hide{display:none}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:1.25rem;padding:1.5rem;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-weight:700;font-size:2rem;color:var(--accent);display:block;margin-bottom:.4rem}
+.step h3{font-size:1.15rem;margin-bottom:.35rem}
+.step p{color:var(--muted);font-size:.95rem}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.cert{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.25rem}
+.cert .logo-box{width:3rem;height:3rem;border-radius:.8rem;display:grid;place-items:center;font-weight:800;font-family:var(--display);color:#fff;flex:none}
+.cert b{display:block;line-height:1.3}
+.cert small{color:var(--muted)}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:1.25rem}
+.quote{background:var(--ink);color:#fff;border-radius:1.25rem;padding:2rem;display:flex;flex-direction:column;gap:1.25rem}
+.quote p{font-size:1.08rem;color:#e7e8f3}
+.quote p::before{content:"“";font-family:var(--display);font-size:3rem;color:var(--lime);display:block;line-height:.6;margin-bottom:.4rem}
+.quote footer{display:flex;align-items:center;gap:.75rem;font-size:.9rem;color:#b9bbd3}
+.quote footer b{color:#fff;display:block}
+.avatar{width:2.6rem;height:2.6rem;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--ink);background:var(--lime);flex:none}
+
+/* contact */
+.contact{background:var(--lime)}
+.contact .wrap{padding-top:5rem;padding-bottom:5rem;display:flex;flex-wrap:wrap;gap:3rem;justify-content:space-between}
+.contact h2{font-size:clamp(2.25rem,5vw,3rem);margin-bottom:1rem}
+.contact-info{flex:1 1 22rem;display:flex;flex-direction:column;gap:1.25rem}
+.contact-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.6rem;font-size:1.05rem}
+.contact-list a{color:var(--ink);font-weight:600;border-bottom:2px solid var(--ink)}
+.contact-list span{display:inline-block;width:5.5rem;color:#3c4a12;font-weight:500}
+form{flex:1 1 22rem;background:#fff;border-radius:1.25rem;padding:1.75rem;display:flex;flex-direction:column;gap:.9rem;box-shadow:0 20px 50px #12142b1a}
+label{font-weight:600;font-size:.9rem;display:flex;flex-direction:column;gap:.35rem}
+input,textarea,select{font:inherit;padding:.75rem .9rem;border:1px solid var(--line);border-radius:.75rem;background:var(--bg);color:var(--ink)}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.form-ok{display:none;color:#15803d;font-weight:600}
+footer.site{padding:2rem 1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+
+/* modal */
+.modal{position:fixed;inset:0;background:#12142bb3;display:none;align-items:flex-start;justify-content:center;padding:4vh 1rem;z-index:100;overflow-y:auto}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:1.5rem;max-width:52rem;width:100%;overflow:hidden;animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(20px)}}
+.modal-head{padding:2rem 2rem 1.25rem;position:relative}
+.modal-head h3{font-size:1.9rem;margin:.4rem 0}
+.modal-close{position:absolute;top:1.25rem;right:1.25rem;width:2.5rem;height:2.5rem;border-radius:50%;border:0;background:var(--bg);font-size:1.4rem;cursor:pointer}
+.modal-body{padding:0 2rem 2rem;display:flex;flex-direction:column;gap:1.5rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.75rem}
+.kpi{background:var(--bg);border-radius:1rem;padding:1rem}
+.kpi b{font-family:var(--display);font-size:1.6rem;color:var(--accent);display:block;line-height:1.2}
+.kpi small{color:var(--muted)}
+.car h4{font-family:var(--display);font-size:1.1rem;margin:0 0 .35rem}
+.car p,.car li{color:var(--muted)}
+.car ul{margin:0;padding-left:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips span{font-size:.82rem;font-weight:600;background:var(--lav);color:#2438c9;padding:.25rem .7rem;border-radius:99px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{transition:none!important;animation:none!important}}
+
+@media print{
+  header,.filters,form,.modal,.btn,.menu-btn{display:none!important}
+  .reveal{opacity:1;transform:none}
+  body{background:#fff}
+  .section{padding:2rem 0}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="nav">
+    <a href="#top" class="logo">Piyush<span>.</span></a>
+    <button class="menu-btn" aria-label="Open menu" id="menuBtn"><span></span><span></span><span></span></button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#services">Skills</a>
+      <a href="#work">Work</a>
+      <a href="#certs">Certifications</a>
+      <a href="#contact" class="btn">Contact me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="wrap hero" style="padding-left:1.5rem;padding-right:1.5rem">
+    <div class="hero-text">
+      <div class="badges">
+        <span class="badge"><span class="dot"></span>Open to full-time roles &amp; internships</span>
+        <span class="badge">Hyderabad · Remote</span>
+      </div>
+      <p class="eyebrow">Digital marketing portfolio</p>
+      <h1>Marketing that brings the <span class="hl">right people</span> to your brand</h1>
+      <p class="hero-sub">I'm Sachin, a digital marketing fresher. I plan and run search, social and content campaigns for small brands, then measure what worked and improve the next round.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:.75rem">
+        <a href="#work" class="btn btn-primary">See my work →</a>
+        <a href="#contact" class="btn btn-outline">Get in touch</a>
+      </div>
+    </div>
+    <div class="hero-photo" aria-label="Portrait of Sachin Kumar G">
+      <!-- Replace this SVG with <img src="photo.jpg" alt="Sachin Kumar G" style="width:100%;height:100%;object-fit:cover"> -->
+      <svg viewBox="0 0 400 500" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><linearGradient id="bgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4e7fb"/><stop offset="1" stop-color="#c9cff5"/></linearGradient></defs>
+        <rect width="400" height="500" fill="url(#bgG)"/>
+        <circle cx="320" cy="90" r="60" fill="#d6f36b" opacity=".7"/>
+        <circle cx="200" cy="200" r="70" fill="#2f45e0"/>
+        <path d="M60 500 C70 360 130 300 200 300 C270 300 330 360 340 500Z" fill="#12142b"/>
+        <text x="200" y="222" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="58" fill="#fff"></text>
+      </svg>
+      <div class="chip c1"><b>3.1×</b>ROAS on a ₹15K test budget</div>
+      <div class="chip c2"><b>+182%</b>organic clicks in 4 months</div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="Results">
+    <div class="wrap grid" style="padding-left:1.5rem;padding-right:1.5rem">
+      <div><div class="stat-num" data-count="182" data-prefix="+" data-suffix="%">+0%</div><div class="stat-label">Organic traffic growth</div></div>
+      <div><div class="stat-num" data-count="3.1" data-decimals="1" data-suffix="x">0x</div><div class="stat-label">Return on ad spend</div></div>
+      <div><div class="stat-num" data-count="48" data-suffix="K">0K</div><div class="stat-label">Social reach</div></div>
+      <div><div class="stat-num" data-count="12">0</div><div class="stat-label">Campaigns delivered</div></div>
+    </div>
+    <p class="wrap stats-note">Figures from my internship, freelance and personal projects (Jan–Nov 2026).</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="wrap about reveal">
+      <h2>About me</h2>
+      <div class="about-body">
+        <p>I'm a commerce graduate who moved into digital marketing because I like seeing a clear link between an idea and a number. Over the last year I've completed a 3-month marketing internship, run campaigns for two local businesses, and grown my own Instagram page about budget travel.</p>
+        <p style="color:var(--muted)">I'm looking for an entry-level role in performance marketing, SEO or social media where I can learn from a strong team and own small campaigns end to end.</p>
+        <div class="facts">
+          <div class="fact"><small>Course</small>Digital Marketing, 2025</div>
+          <div class="fact"><small>Experience</small>freelancer</div>
+          <div class="fact"><small>Languages</small>English, Hindi</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="services" class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="reveal">What I do</h2>
+      <p class="lead reveal">Six core areas I've practised on real projects, with the tools I use for each.</p>
+      <div class="grid-3" id="skills"></div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="reveal">Selected work</h2>
+      <p class="lead reveal">Each project shows the challenge, what I did and the result. Click a card for the full case study.</p>
+      <div class="filters reveal" id="filters"></div>
+      <div class="grid-3" id="projects" style="gap:2rem 1.5rem"></div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="reveal">How I work</h2>
+      <p class="lead reveal">The same five steps on every project, big or small.</p>
+      <div class="steps reveal">
+        <div class="step"><h3>Research</h3><p>Audience, competitors, keywords and the current numbers.</p></div>
+        <div class="step"><h3>Strategy</h3><p>One clear goal, the channels that fit it and a target KPI.</p></div>
+        <div class="step"><h3>Execute</h3><p>Content, creatives, ads and tracking set up properly.</p></div>
+        <div class="step"><h3>Measure</h3><p>GA4 and platform reports checked weekly against the KPI.</p></div>
+        <div class="step"><h3>Optimise</h3><p>Cut what doesn't work, scale what does, and write it down.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTS -->
+  <section id="certs" class="section" style="padding-top:0">
+    <div class="wrap">
+      <h2 class="reveal">Certifications</h2>
+      <p class="lead reveal">Industry certifications completed alongside hands-on projects.</p>
+      <div class="certs reveal">
+        <div class="cert"><div class="logo-box" style="background:#4285f4">G</div><div><b>Google Ads Search Certification</b><small>Google Skillshop · 2026</small></div></div>
+        <div class="cert"><div class="logo-box" style="background:#f9ab00">GA</div><div><b>Google Analytics Certification</b><small>Google Skillshop · 2026</small></div></div>
+        <div class="cert"><div class="logo-box" style="background:#0866ff">M</div><div><b>Meta Certified Digital Marketing Associate</b><small>Meta Blueprint · 2026</small></div></div>
+        <div class="cert"><div class="logo-box" style="background:#ff7a59">H</div><div><b>Inbound Marketing</b><small>HubSpot Academy · 2025</small></div></div>
+        <div class="cert"><div class="logo-box" style="background:#ff642d">S</div><div><b>SEO Fundamentals</b><small>Semrush Academy · 2025</small></div></div>
+        <div class="cert"><div class="logo-box" style="background:#12142b">DM</div><div><b>Fundamentals of Digital Marketing</b><small>Google Digital Garage · 2025</small></div></div>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="contact-info">
+        <h2>Let's grow your brand</h2>
+        <p style="font-size:1.15rem;max-width:30rem">Hiring for a marketing role or need help with a small campaign? I usually reply within a day.</p>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:piyushworks@zohomail.in">piyushworks@zohomail.in</a></li>
+          <li><span>Phone</span><a href="tel:+918827018702">+91 8827018702</a></li>
+          <li><span>LinkedIn</span><a href="#" target="_blank" rel="noopener">linkedin.com/in/</a></li>
+        </ul>
+       
+      </div>
+      <form id="contactForm">
+        <h3 style="font-size:1.4rem">Send a message</h3>
+        <label>Name<input name="name" required placeholder="Your name"></label>
+        <label>Email<input name="email" type="email" required placeholder="you@company.com"></label>
+        <label>I'm reaching out about
+          <select name="topic"><option>A job opening</option><option>An internship</option><option>A freelance project</option><option>Something else</option></select>
+        </label>
+        <label>Message<textarea name="msg" rows="4" required placeholder="Tell me a little about it"></textarea></label>
+        <button class="btn btn-primary" type="submit" style="justify-content:center">Send message</button>
+        <p class="form-ok" id="formOk">Thanks! Your email app should open with the message ready to send.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">© 2026 Piyush· Digital marketing portfolio</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-box" id="modalBox"></div>
+</div>
+
+<script>
+const SKILLS = [
+  {name:'SEO', icon:'<path d="M11 4a7 7 0 1 0 4.2 12.6L20 21.4 21.4 20l-4.8-4.8A7 7 0 0 0 11 4zm0 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10z"/>', bg:'#dfe2f5', text:'Keyword research, on-page fixes and technical checks.', tools:'Search Console · Keyword Planner · Ubersuggest', level:80},
+  {name:'Social media', icon:'<path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 2v14h10V4H7zm4 15v1h2v-1h-2z"/>', bg:'#e9f7c4', text:'Content calendars, Reels, creatives and community replies.', tools:'Meta Business Suite · Canva · CapCut', level:85},
+  {name:'Paid ads', icon:'<path d="M12 2a10 10 0 1 0 10 10h-2a8 8 0 1 1-8-8V2zm0 4a6 6 0 1 0 6 6h-2a4 4 0 1 1-4-4V6zm0 4a2 2 0 1 0 2 2l7-7-1.4-1.4-7 7A2 2 0 0 0 12 10z"/>', bg:'#f5dfe9', text:'Search and social campaigns with tested audiences and creatives.', tools:'Google Ads · Meta Ads', level:70},
+  {name:'Content', icon:'<path d="M3 17.2V21h3.8L17.8 9.9l-3.7-3.7L3 17.2zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7L20.7 7z"/>', bg:'#fdf0d5', text:'Blogs, captions and landing page copy written for search and people.', tools:'WordPress · ChatGPT · Grammarly', level:80},
+  {name:'Email', icon:'<path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.3 7 12 11.4 18.7 7H5.3z"/>', bg:'#dcf0fa', text:'Lists, newsletters and automated welcome and follow-up flows.', tools:'Mailchimp · HubSpot', level:65},
+  {name:'Analytics', icon:'<path d="M4 20V10h3v10H4zm6.5 0V4h3v16h-3zM17 20v-7h3v7h-3z"/>', bg:'#e8e1f7', text:'Tracking setup, dashboards, reports and next-step recommendations.', tools:'Google Analytics 4 · Looker Studio · Excel', level:75}
+];
+
+const PROJECTS = [
+  {id:'seo', cat:'SEO', title:'Local SEO for a fitness store', brand:'FitKart Store · Freelance', headline:'+182% organic clicks in 4 months', color:'#dfe2f5', chart:'line',
+   kpis:[['+182%','Organic clicks'],['14','Keywords on page 1'],['+64%','Store direction requests'],['4 mo','Timeline']],
+   challenge:'A small sports-nutrition store in Bengaluru got almost no traffic from Google. Its website had thin product pages, missing meta tags and an unclaimed Google Business Profile.',
+   action:['Researched 60+ local and product keywords and mapped them to pages','Rewrote titles, meta descriptions and H1s for 25 pages','Claimed and optimised the Google Business Profile with photos, posts and Q&A','Published 6 blog posts answering common supplement questions','Fixed broken links and compressed images, improving mobile load time by 1.8s'],
+   result:'Organic clicks rose from 310 to 875 per month in Search Console. 14 target keywords reached page one, and direction requests from Google Maps grew 64%.',
+   learn:'Local SEO moved faster than blog content. Next time I would start with the Business Profile and reviews in week one.',
+   tools:['Google Search Console','Keyword Planner','Ubersuggest','Google Business Profile','WordPress']},
+  {id:'social', cat:'Social media', title:'Instagram growth for a café', brand:'BrewNest Café · Internship', headline:'48K reach and 2.4× weekend bookings', color:'#e9f7c4', chart:'bars',
+   kpis:[['48K','Monthly reach'],['+1,900','New followers'],['6.8%','Engagement rate'],['2.4×','Weekend bookings']],
+   challenge:'The café posted irregularly and its Instagram had 1,100 followers with low engagement. The owner wanted more weekend table bookings.',
+   action:['Built a 30-day content calendar mixing Reels, carousels and stories','Shot and edited 12 Reels on a phone using CapCut','Ran a "Weekend Brunch" UGC contest with a local food blogger','Added a booking link to bio and story highlights','Replied to every comment and DM within a few hours'],
+   result:'Monthly reach grew from 6K to 48K and followers from 1,100 to 3,000 in three months. Instagram became the top source of weekend bookings, which grew 2.4×.',
+   learn:'Behind-the-scenes Reels beat polished product photos by 3× on reach. Real people sell better than perfect shots.',
+   tools:['Meta Business Suite','Canva','CapCut','Instagram Insights']},
+  {id:'ads', cat:'Paid ads', title:'Meta & Google ads on a small budget', brand:'FitKart Store · Freelance', headline:'3.1× ROAS on ₹15,000 spend', color:'#f5dfe9', chart:'donut',
+   kpis:[['3.1×','ROAS'],['₹15K','Total spend'],['₹46.5K','Revenue'],['-38%','Cost per purchase']],
+   challenge:'The store wanted to test paid ads for its whey protein range with only ₹15,000 for one month.',
+   action:['Split budget 60/40 between Google Search and Meta','Set up GA4 e-commerce events and the Meta Pixel first','Tested 3 audiences and 4 creatives on Meta with ₹500/day','Paused losing ad sets after 4 days and moved budget to the winner','Added negative keywords weekly to cut wasted Google spend'],
+   result:'The campaign brought ₹46,500 in tracked revenue (3.1× ROAS). Cost per purchase fell 38% from week one to week four.',
+   learn:'Getting tracking right before spending a rupee was the most valuable step. Without it, I couldn\'t have found the winning ad set.',
+   tools:['Google Ads','Meta Ads Manager','Google Analytics 4','Google Tag Manager']},
+  {id:'content', cat:'Content', title:'Budget travel blog & Instagram', brand:'Personal project', headline:'9K monthly readers in 6 months', color:'#fdf0d5', chart:'line2',
+   kpis:[['9K','Monthly readers'],['22','Articles published'],['31%','From Pinterest'],['3:40','Avg. time on page']],
+   challenge:'I wanted to practise SEO writing and content distribution on a site I fully controlled, starting from zero.',
+   action:['Picked a niche (South India budget trips) with low-competition keywords','Wrote 22 long-form guides with original photos','Repurposed each post into Pins, carousels and a short Reel','Built internal links between related guides'],
+   result:'The blog reached 9,000 monthly readers in six months, with 31% of traffic from Pinterest and an average time on page of 3 min 40 s.',
+   learn:'One piece of content can feed five channels. Repurposing gave me 3× more traffic than writing new posts.',
+   tools:['WordPress','Rank Math','Pinterest','Canva']},
+  {id:'email', cat:'Email', title:'Welcome email flow', brand:'BrewNest Café · Internship', headline:'52% open rate, 18% coupon redemption', color:'#dcf0fa', chart:'bars2',
+   kpis:[['52%','Open rate'],['11%','Click rate'],['18%','Coupon redemption'],['850','Subscribers']],
+   challenge:'The café collected emails through Wi-Fi sign-ups but never sent anything to them.',
+   action:['Cleaned and segmented an 850-contact list','Designed a 3-email welcome flow with a first-visit coupon','A/B tested two subject lines on the first email','Set up a monthly newsletter with new menu items'],
+   result:'The flow averaged a 52% open rate and 11% click rate. 18% of new subscribers redeemed the coupon in store.',
+   learn:'Personal subject lines ("Priya from BrewNest") beat promotional ones by 14 points on opens.',
+   tools:['Mailchimp','Canva']},
+  {id:'analytics', cat:'Analytics', title:'GA4 & Looker Studio dashboard', brand:'Course capstone project', headline:'One-page weekly report replacing 4 spreadsheets', color:'#e8e1f7', chart:'dash',
+   kpis:[['4 → 1','Reports merged'],['12','KPIs tracked'],['2 hrs','Saved per week'],['A+','Capstone grade']],
+   challenge:'For my course capstone, a mock D2C brand had data spread across GA4, Meta Ads and spreadsheets, so nobody could see performance at a glance.',
+   action:['Set up GA4 events and conversions for key actions','Connected GA4, Google Ads and Sheets to Looker Studio','Built a one-page dashboard with channel, funnel and campaign views','Wrote a short guide on reading and acting on each chart'],
+   result:'The dashboard replaced four manual reports and saved about two hours of reporting every week. It earned the top grade in my batch.',
+   learn:'A good report answers "what should we do next?", not just "what happened?".',
+   tools:['Google Analytics 4','Looker Studio','Google Sheets']}
+];
+
+function thumbSVG(type){
+  const ink='#12142b', a='#2f45e0', l='#d6f36b';
+  const frame = inner => `<svg viewBox="0 0 400 300" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="40" y="40" width="320" height="220" rx="16" fill="#fff"/><circle cx="62" cy="60" r="5" fill="#f5dfe9"/><circle cx="78" cy="60" r="5" fill="#e9f7c4"/><circle cx="94" cy="60" r="5" fill="#dfe2f5"/>${inner}</svg>`;
+  switch(type){
+    case 'line': return frame(`<polyline points="70,220 120,205 170,200 220,170 270,130 320,95" fill="none" stroke="${a}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polygon points="70,220 120,205 170,200 220,170 270,130 320,95 320,235 70,235" fill="${a}" opacity=".12"/><circle cx="320" cy="95" r="8" fill="${l}" stroke="${ink}" stroke-width="3"/><rect x="70" y="85" width="90" height="12" rx="6" fill="#eef0f7"/>`);
+    case 'line2': return frame(`<polyline points="70,225 110,215 150,200 190,190 230,160 270,140 320,100" fill="none" stroke="#e0a100" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><polyline points="70,230 110,228 150,222 190,215 230,205 270,190 320,170" fill="none" stroke="${a}" stroke-width="3" stroke-dasharray="6 6"/><rect x="70" y="85" width="120" height="12" rx="6" fill="#eef0f7"/>`);
+    case 'bars': return frame([60,85,70,115,135,160].map((h,i)=>`<rect x="${75+i*45}" y="${235-h}" width="28" height="${h}" rx="6" fill="${i==5?a:'#c7cdf2'}"/>`).join('')+`<rect x="70" y="85" width="90" height="12" rx="6" fill="#eef0f7"/>`);
+    case 'bars2': return frame([[110,'52%'],[70,'34%'],[45,'18%']].map((d,i)=>`<rect x="80" y="${110+i*42}" width="${d[0]*2}" height="26" rx="8" fill="${['#2f45e0','#7b8bf0','#c7cdf2'][i]}"/><text x="${90+d[0]*2}" y="${128+i*42}" font-family="Inter" font-size="14" font-weight="700" fill="${ink}">${d[1]}</text>`).join(''));
+    case 'donut': return frame(`<circle cx="150" cy="160" r="60" fill="none" stroke="#eef0f7" stroke-width="26"/><circle cx="150" cy="160" r="60" fill="none" stroke="${a}" stroke-width="26" stroke-dasharray="${2*Math.PI*60*.76} 999" transform="rotate(-90 150 160)"/><text x="150" y="170" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="30" fill="${ink}">3.1×</text><rect x="240" y="120" width="90" height="14" rx="7" fill="#eef0f7"/><rect x="240" y="150" width="70" height="14" rx="7" fill="#eef0f7"/><rect x="240" y="180" width="80" height="14" rx="7" fill="${l}"/>`);
+    case 'dash': return frame(`<rect x="62" y="80" width="80" height="50" rx="8" fill="#eef0f7"/><rect x="152" y="80" width="80" height="50" rx="8" fill="#eef0f7"/><rect x="242" y="80" width="96" height="50" rx="8" fill="${l}"/><polyline points="70,225 110,200 150,210 190,175 230,185 270,155 330,150" fill="none" stroke="${a}" stroke-width="4" stroke-linecap="round"/><rect x="62" y="145" width="276" height="1" fill="#eef0f7"/>`);
+  }
+}
+
+// Skills
+document.getElementById('skills').innerHTML = SKILLS.map(s=>`
+  <div class="card reveal">
+    <h3><span class="icon" style="background:${s.bg}"><svg viewBox="0 0 24 24" width="20" height="20" fill="#12142b" aria-hidden="true">${s.icon}</svg></span>${s.name}</h3>
+    <p>${s.text}</p>
+    <p class="tools" style="margin:0">${s.tools}</p>
+    <div class="bar" title="Confidence ${s.level}%"><i data-w="${s.level}"></i></div>
+  </div>`).join('');
+
+// Projects + filters
+const cats = ['All', ...new Set(PROJECTS.map(p=>p.cat))];
+document.getElementById('filters').innerHTML = cats.map((c,i)=>`<button class="filter${i?'':' active'}" data-cat="${c}">${c}</button>`).join('');
+document.getElementById('projects').innerHTML = PROJECTS.map(p=>`
+  <button class="work-card reveal" data-id="${p.id}" data-cat="${p.cat}" aria-label="Open case study: ${p.title}">
+    <div class="thumb" style="background:${p.color}">${thumbSVG(p.chart)}<span class="tag">${p.cat}</span></div>
+    <h3>${p.title}</h3>
+    <span class="meta">${p.brand}</span>
+    <span class="result">${p.headline}</span>
+  </button>`).join('');
+
+document.getElementById('filters').addEventListener('click', e=>{
+  const b = e.target.closest('.filter'); if(!b) return;
+  document.querySelectorAll('.filter').forEach(f=>f.classList.toggle('active', f===b));
+  document.querySelectorAll('.work-card').forEach(c=>c.classList.toggle('hide', b.dataset.cat!=='All' && c.dataset.cat!==b.dataset.cat));
+});
+
+// Modal
+const modal = document.getElementById('modal'), box = document.getElementById('modalBox');
+function openCase(id){
+  const p = PROJECTS.find(x=>x.id===id);
+  box.innerHTML = `
+    <div class="thumb" style="background:${p.color};height:220px">${thumbSVG(p.chart)}</div>
+    <div class="modal-head">
+      <button class="modal-close" aria-label="Close" onclick="closeCase()">×</button>
+      <span class="eyebrow">${p.cat} · ${p.brand}</span>
+      <h3 id="mTitle">${p.title}</h3>
+    </div>
+    <div class="modal-body">
+      <div class="kpis">${p.kpis.map(k=>`<div class="kpi"><b>${k[0]}</b><small>${k[1]}</small></div>`).join('')}</div>
+      <div class="car"><h4>Challenge</h4><p>${p.challenge}</p></div>
+      <div class="car"><h4>What I did</h4><ul>${p.action.map(a=>`<li>${a}</li>`).join('')}</ul></div>
+      <div class="car"><h4>Result</h4><p>${p.result}</p></div>
+      <div class="car"><h4>What I learned</h4><p>${p.learn}</p></div>
+      <div class="chips">${p.tools.map(t=>`<span>${t}</span>`).join('')}</div>
+    </div>`;
+  modal.classList.add('open'); document.body.style.overflow='hidden';
+  box.querySelector('.modal-close').focus();
+}
+function closeCase(){ modal.classList.remove('open'); document.body.style.overflow=''; }
+document.getElementById('projects').addEventListener('click', e=>{ const c=e.target.closest('.work-card'); if(c) openCase(c.dataset.id); });
+modal.addEventListener('click', e=>{ if(e.target===modal) closeCase(); });
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeCase(); });
+
+// Nav
+const hdr=document.getElementById('hdr'), links=document.getElementById('navLinks');
+document.getElementById('menuBtn').onclick=()=>links.classList.toggle('open');
+links.addEventListener('click',e=>{ if(e.target.tagName==='A') links.classList.remove('open'); });
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled', scrollY>10),{passive:true});
+
+// Reveal + bars + counters
+const io = new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('.bar i').forEach(i=>i.style.width=i.dataset.w+'%');
+  io.unobserve(e.target);
+}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const cio = new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting) return;
+  const el=e.target, end=+el.dataset.count, dec=+(el.dataset.decimals||0), pre=el.dataset.prefix||'', suf=el.dataset.suffix||'';
+  const t0=performance.now(), dur=1400;
+  (function tick(t){ const k=Math.min(1,(t-t0)/dur), v=end*(1-Math.pow(1-k,3));
+    el.textContent=pre+v.toFixed(dec)+suf; if(k<1) requestAnimationFrame(tick); })(t0);
+  cio.unobserve(el);
+}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+
+// Contact form → mailto
+document.getElementById('contactForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const body=`${f.get('msg')}\n\n— ${f.get('name')} (${f.get('email')})`;
+  location.href=`mailto:piyushworks@zohomail.in?subject=${encodeURIComponent(f.get('topic')+' – from your portfolio')}&body=${encodeURIComponent(body)}`;
+  document.getElementById('formOk').style.display='block';
+});
+
+window.addEventListener('beforeprint',()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')));
+</script>
+</body>
+</html>
